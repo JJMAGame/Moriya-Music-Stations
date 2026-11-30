@@ -1,0 +1,22 @@
+[
+    {
+        "nome": "Moriya Music Stations - Parte 2 (Emocionalmente bnuuy)",
+        "dataInicio": "",
+        "dataFim": "",
+        "linkDownload": "https://youtu.be/Osqf4oIK0E8?si=t_jrQ1fmgE79Ohem",
+        "mapas": [
+            {
+                "nome": "Igorrr - Very Noise",
+                "base": 3,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Igorrr - Houmous",
+                "base": 6,
+                "dificuldade": "1,2,3,4"
+            }
+        ],
+        "videoId": "",
+        "rainbow": true
+    }
+]
