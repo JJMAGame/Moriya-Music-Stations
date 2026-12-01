@@ -10,5 +10,11 @@
         "nome": "The Alvaro",
         "descricao": "Participante do evento",
         "link": "#"
+    },
+    {
+        "foto": "images/miner.png",
+        "nome": "Minerinho da pesada",
+        "descricao": "Participante do evento e animador",
+        "link": "https://www.youtube.com/@minerinhodapesada"
     }
 ]
