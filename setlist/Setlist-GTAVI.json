@@ -6,21 +6,6 @@
         "linkDownload": "https://github.com/JJMAGame/Moriya-Music-Stations/releases/tag/setlistespecial",
         "mapas": [
             {
-                "nome": "Iron Maiden - The Trooper",
-                "base": 6,
-                "dificuldade": "1,2,3,4"
-            },
-            {
-                "nome": "Pantera - I'm Broken",
-                "base": 4,
-                "dificuldade": "1,2,3,4"
-            },
-            {
-                "nome": "Slayer - Raining Blood",
-                "base": 6,
-                "dificuldade": "1,2,3,4"
-            },
-            {
                 "nome": "April Wine - Roller",
                 "base": 4,
                 "dificuldade": "2,4"
@@ -28,6 +13,11 @@
             {
                 "nome": "Bad Company - Rock 'n' Roll Fantasy",
                 "base": 3,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Iron Maiden - The Trooper",
+                "base": 6,
                 "dificuldade": "1,2,3,4"
             },
             {
@@ -41,14 +31,99 @@
                 "dificuldade": "1,2,3,4"
             },
             {
-                "nome": "Tom Petty - Love Is A Long Road",
-                "base": 2,
-                "dificuldade": "4"
+                "nome": "Metallica - Battery",
+                "base": 6,
+                "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "MGMT - Electric Feel (Justice Remix)",
                 "base": 2,
                 "dificuldade": "4"
+            },
+            {
+                "nome": "Pantera - I'm Broken",
+                "base": 4,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Slayer - Raining Blood",
+                "base": 6,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Tom Petty - Love Is A Long Road",
+                "base": 2,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Justice - DVNO (Live Version)",
+                "base": 6,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Linkin Park - In the End",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Megadeth - Symphony of Destruction",
+                "base": 4,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Our Last Night - good 4 u",
+                "base": 2,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Overkill - Rotten to the Core",
+                "base": 4,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Queen - Hammer to Fall",
+                "base": 3,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Sepultura - Territory",
+                "base": 4,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Styx - Too Much Time on My Hands",
+                "base": 3,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "System Of A Down - Sugar",
+                "base": 4,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Tove Lo - Blood In Your Eyes",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Franz Liszt - Preludio & Fusees",
+                "base": 1,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Freddie Mercury - MAMA",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Sergei Rachmaninoff - Little Red Riding Hood",
+                "base": 6,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Wolfgang Amadeus Mozart - Cosi fan tutte",
+                "base": 3,
+                "dificuldade": "1,2,3,4"
             }
         ]
     }
