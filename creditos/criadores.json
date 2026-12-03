@@ -4,5 +4,11 @@
         "nome": "JJMAGame",
         "descricao": "Idealizador e desenvolvedor do projeto.",
         "link": "https://github.com/JJMAGame"
+    },
+    {
+        "foto": "images/Layla.jpg",
+        "nome": "Layla",
+        "descricao": "Criador do Fundo do site",
+        "link": "https://www.youtube.com/channel/UCi_4TU4Q9Xl4fxvEBqgzG4Q"
     }
 ]
