@@ -1,117 +1,146 @@
 [
     {
-        "nome": "Moriya Music Stations - Parte 4 (Maldito Teclado do crl / desenvolvimento )",
+        "nome": "Moriya Music Stations - Parte 4",
         "dataInicio": "",
         "dataFim": "",
         "linkDownload": "https://github.com/JJMAGame/Moriya-Music-Stations/releases/tag/setlistmms4",
         "mapas": [
             {
-                "nome": "Anamanaguchi - My Skateboard Will Go On",
+                "nome": "Æternity - Self-Destruct Sequence (Extended Aeon Bridge Cover)",
                 "base": 1,
                 "dificuldade": "1,2,3,4"
             },
             {
-                "nome": "Billy Idol - Rebel Yell",
-                "base": 4,
-                "dificuldade": "1,2,3,4"
-            },
-            {
-                "nome": "Daisuke Ishiwatari - Out of the Box",
-                "base": 5,
-                "dificuldade": "1,2,3,4"
-            },
-            {
-                "nome": "Daisuke Ishiwatari - The Midnight Carnival",
-                "base": 4,
-                "dificuldade": "1,2,3,4"
-            },
-            {
-                "nome": "Dominik Johann - Good Job, You've Made It To The Bottom of The Mind Control Facility: Well Done.",
-                "base": 2,
-                "dificuldade": "1,2,3,4"
-            },
-            {
-                "nome": "Dragonforce - Through the Fire and Flames",
-                "base": 6,
-                "dificuldade": "1,2,3,4"
-            },
-            {
-                "nome": "Duran Duran - New Moon on Monday",
-                "base": 4,
-                "dificuldade": "1,2,3,4"
-            },
-            {
-                "nome": "Hikaru Utada (feat. Skrillex) - Face My Fears (English Version)",
-                "base": 3,
-                "dificuldade": "1,2,3,4"
-            },
-            {
-                "nome": "Ken Blast - The Top",
-                "base": 3,
-                "dificuldade": "1,2,3,4"
-            },
-            {
-                "nome": "Mitsuharu Fukuyama - Baka Mitai (Taxi Driver Edition)",
+                "nome": "Conjurer - Choke",
                 "base": 1,
                 "dificuldade": "1,2,3,4"
             },
             {
-                "nome": "Scott Lloyd Shelly - Empress of Light",
-                "base": 6,
+                "nome": "Conjurer - The Mire",
+                "base": 1,
                 "dificuldade": "1,2,3,4"
             },
             {
-                "nome": "Ben Woods - Master of the Air",
-                "base": 4,
-                "dificuldade": "4"
+                "nome": "Hollywood Burns - Scherzo No. 5 in Death Minor",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
             },
             {
-                "nome": "Imperial Circus Dead Decadence - Uta",
+                "nome": "Keygen Church - Tenebre Rosso Sangue",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "LilDeuceDeuce - Beep Beep I'm a Sheep",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Manuel - Gas Gas Gas",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "MASTER BOOT RECORD - BAYAREA.BMP",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "MASTER BOOT RECORD - Castlevania",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "MASTER BOOT RECORD - DMA 0 DRAM REFRESH",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Teminite - Believe",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "The Algorithm - Trojans (Hard Mode)",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "The Tony Danza Tapdance Extravaganza - Rudy X 3",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Touché Amoré - ~",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Yesten's Legacy - SEXSEXSEXSEXSEX",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Bonetrousle (Nintendo Switch Version) - Undertale",
                 "base": 1,
                 "dificuldade": "4"
             },
             {
-                "nome": "Sammy Boller - Temple of time",
-                "base": 4,
+                "nome": "DistantCry - Beat 9",
+                "base": 1,
                 "dificuldade": "4"
             },
             {
-                "nome": "Super Smash Bros. Ultimate - Ham Sandwich - El Chavo",
-                "base": 4,
+                "nome": "DistantCry - Beat 24",
+                "base": 1,
                 "dificuldade": "4"
             },
             {
-                "nome": "The Living Tombstone - It Doesn't Matter",
-                "base": 6,
+                "nome": "DistantCry - Beat 27",
+                "base": 1,
                 "dificuldade": "4"
             },
             {
-                "nome": "Yooh - Road to the LegendD,",
-                "base": 6,
+                "nome": "DistantCry - Beat 31",
+                "base": 1,
                 "dificuldade": "4"
             },
             {
-                "nome": "Keygen Church - Bullug Gegbug Ibgabiug Gixcure Dagabciea Fuic",
-                "base": 8,
+                "nome": "Grass Land 2 - Kirby's Dream Land 3",
+                "base": 1,
                 "dificuldade": "4"
             },
             {
-                "nome": "BGM - Outcast",
-                "base": 4,
+                "nome": "LadyBaby - Nippon Manju",
+                "base": 1,
                 "dificuldade": "4"
             },
             {
-                "nome": "Igorrr - Houmous",
-                "base": 6,
-                "dificuldade": "1,2,3,4"
+                "nome": "Looping Steps (OST Version) - Super Mario 64",
+                "base": 1,
+                "dificuldade": "4"
             },
             {
-                "nome": "Igorrr - Very Noise",
-                "base": 3,
-                "dificuldade": "1,2,3,4"
+                "nome": "Pigstep - Minecraft",
+                "base": 1,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Telefraged",
+                "base": 1,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Valve Studio Orchestra - Intruder Alert",
+                "base": 1,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Wood Man Stage (OST Mix) - Mega Man 2",
+                "base": 1,
+                "dificuldade": "4"
             }
         ],
-        "videoId": "",
-        "rainbow": true
+        "videoId": ""
     }
 ]
