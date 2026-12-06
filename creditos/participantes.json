@@ -16,5 +16,11 @@
         "nome": "Minerinho da pesada",
         "descricao": "Participante do evento e animador",
         "link": "https://www.youtube.com/@minerinhodapesada"
+    },
+    {
+        "foto": "images/happyzii.png",
+        "nome": "happyzii",
+        "descricao": "Participante do evento",
+        "link": "#"
     }
 ]
