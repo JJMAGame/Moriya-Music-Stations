@@ -1,0 +1,117 @@
+[
+    {
+        "nome": "Moriya Music Stations - Parte 4 (Maldito Teclado do crl / desenvolvimento )",
+        "dataInicio": "",
+        "dataFim": "",
+        "linkDownload": "https://github.com/JJMAGame/Moriya-Music-Stations/releases/tag/setlistmms4",
+        "mapas": [
+            {
+                "nome": "Anamanaguchi - My Skateboard Will Go On",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Billy Idol - Rebel Yell",
+                "base": 4,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Daisuke Ishiwatari - Out of the Box",
+                "base": 5,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Daisuke Ishiwatari - The Midnight Carnival",
+                "base": 4,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Dominik Johann - Good Job, You've Made It To The Bottom of The Mind Control Facility: Well Done.",
+                "base": 2,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Dragonforce - Through the Fire and Flames",
+                "base": 6,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Duran Duran - New Moon on Monday",
+                "base": 4,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Hikaru Utada (feat. Skrillex) - Face My Fears (English Version)",
+                "base": 3,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Ken Blast - The Top",
+                "base": 3,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Mitsuharu Fukuyama - Baka Mitai (Taxi Driver Edition)",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Scott Lloyd Shelly - Empress of Light",
+                "base": 6,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Ben Woods - Master of the Air",
+                "base": 4,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Imperial Circus Dead Decadence - Uta",
+                "base": 1,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Sammy Boller - Temple of time",
+                "base": 4,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Super Smash Bros. Ultimate - Ham Sandwich - El Chavo",
+                "base": 4,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "The Living Tombstone - It Doesn't Matter",
+                "base": 6,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Yooh - Road to the LegendD,",
+                "base": 6,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Keygen Church - Bullug Gegbug Ibgabiug Gixcure Dagabciea Fuic",
+                "base": 8,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "BGM - Outcast",
+                "base": 4,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Igorrr - Houmous",
+                "base": 6,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Igorrr - Very Noise",
+                "base": 3,
+                "dificuldade": "1,2,3,4"
+            }
+        ],
+        "videoId": "",
+        "rainbow": true
+    }
+]
