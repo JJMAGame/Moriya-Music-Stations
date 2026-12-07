@@ -19,6 +19,7 @@
         body {
             padding: 20px;
             min-height: 100vh;
+            min-height: 100dvh;
             background: #1a0f12;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
@@ -110,6 +111,7 @@
 
         /* CONTAINER DOS EVENTOS */
         .container-eventos {
+            position: relative;
             min-width: 0;
             background: var(--painel);
             backdrop-filter: blur(10px);
@@ -121,7 +123,42 @@
             display: flex;
             flex-direction: column;
             max-height: calc(100vh - 240px);
+            max-height: calc(100dvh - 240px);
             min-height: 320px;
+        }
+
+        /* Botão circular do Clone Hero (fora do fluxo: não empurra o layout) */
+        .btn-clone-hero {
+            position: absolute;
+            left: -105px;
+            top: 10%;
+            transform: translateY(-50%);
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            overflow: hidden;
+            z-index: 2;
+            border: 3px solid rgba(233, 69, 96, 0.85);
+            background: #1a0f12;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55), 0 0 18px rgba(233, 69, 96, 0.35);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .btn-clone-hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .btn-clone-hero:hover {
+            border-color: #ff8a9a;
+            box-shadow: 0 8px 26px rgba(0, 0, 0, 0.6), 0 0 26px rgba(233, 69, 96, 0.65);
+        }
+
+        .btn-clone-hero:focus-visible {
+            outline: 2px solid #f0a6b0;
+            outline-offset: 3px;
         }
 
         /* Cabeçalho do painel esquerdo (não rola junto com a lista) */
@@ -145,6 +182,7 @@
             color: var(--texto-suave);
             display: flex;
             align-items: center;
+            flex-wrap: wrap;
             gap: 8px;
         }
 
@@ -418,6 +456,7 @@
             display: flex;
             flex-direction: column;
             max-height: calc(100vh - 240px);
+            max-height: calc(100dvh - 240px);
             min-height: 320px;
             overflow: hidden;
         }
@@ -570,6 +609,7 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
+            min-height: 44px;
             font-family: inherit;
             font-size: 12px;
             font-weight: 800;
@@ -628,22 +668,40 @@
         /* ============================================================
            RESPONSIVO
         ============================================================ */
+        /* Sem espaço à esquerda: o botão vira um selo no topo do painel */
+        @media (max-width: 1320px) {
+            .btn-clone-hero {
+                left: 18px;
+                top: -38px;
+                transform: none;
+                width: 54px;
+                height: 54px;
+            }
+        }
+
         @media (max-width: 1024px) {
+            body { padding-bottom: 90px; }
             .layout { grid-template-columns: minmax(0, 1fr); }
-            .container-eventos { max-height: 78vh; }
-            .container-creditos { position: static; max-height: 60vh; }
+            .container-eventos { max-height: 78vh; max-height: 78dvh; }
+            .container-creditos { position: static; max-height: 60vh; max-height: 60dvh; }
         }
 
         @media (max-width: 600px) {
-            body { padding: 14px; }
+            body { padding: 14px 14px 90px; }
             .header-container { padding: 20px; }
             .rainbow-title { font-size: 24px; }
-            .container-eventos { padding: 16px; max-height: 80vh; }
-            .container-creditos { max-height: 70vh; }
+            .container-eventos { padding: 16px; max-height: 80vh; max-height: 80dvh; }
+            .container-creditos { max-height: 70vh; max-height: 70dvh; }
             .evento-card .evento-titulo { padding: 14px; }
             .evento-card .evento-titulo h2 { font-size: 15px; }
             .evento-corpo { padding: 0 14px 14px 14px; }
             .eventos-scroll { padding-top: 12px; }
+            .btn-clone-hero {
+                left: 14px;
+                top: -34px;
+                width: 48px;
+                height: 48px;
+            }
             .btn-dev { right: 14px; bottom: 14px; }
             .dev-popover { right: 14px; bottom: 66px; width: 240px; }
         }
@@ -677,6 +735,10 @@
 
         <!-- 2.1 PAINEL DAS MÚSICAS (com scroll próprio) -->
         <section class="container-eventos" aria-label="Setlists disponíveis">
+            <a class="btn-clone-hero" href="https://clonehero.net/" target="_blank" rel="noopener noreferrer" aria-label="Abrir o site do Clone Hero" title="Clone Hero">
+                <img src="images/Ch.png" alt="Clone Hero">
+            </a>
+
             <div class="eventos-head">
                 <h2>
                     🎵 Setlists
