@@ -1002,20 +1002,13 @@
                 if (contadorEl) contadorEl.textContent = 'erro';
             });
 
-        /* ============================================================
+        /* ------------------------------------------------------------.
            CRÉDITOS — divididos em 3 arquivos:
              criadores.json      -> label "Criadores"
              participantes.json  -> label "Participantes"
              setlist.json        -> label "Setlist"
-           ------------------------------------------------------------
-           Cada arquivo é uma LISTA de pessoas:
-           [
-               { "foto": "images/nome.png", "nome": "Fulano",
-                 "descricao": "O que fez", "link": "https://..." }
-           ]
-           Também aceita as chaves "Foto", "Nome", "Descrição",
-           "Link"/"href" e "imagem".
-        ============================================================ */
+           ------------------------------------------------------------.
+         */
         function campo(obj, ...chaves) {
             for (const chave of chaves) {
                 if (obj && obj[chave] !== undefined && obj[chave] !== null) return obj[chave];
