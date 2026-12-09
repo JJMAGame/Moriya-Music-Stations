@@ -24,6 +24,116 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
+        body.loading { overflow: hidden; }
+
+        /* ============================================================
+           TELA DE CARREGAMENTO (clique para entrar e liberar o autoplay)
+        ============================================================ */
+        .loading-screen {
+            position: fixed;
+            inset: 0;
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background: radial-gradient(circle at 50% 40%, rgba(74, 22, 31, 0.98), rgba(10, 6, 8, 0.99));
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            transition: opacity 0.4s ease, visibility 0.4s ease;
+        }
+
+        .loading-screen--saindo {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .loading-screen[hidden] { display: none; }
+
+        .loading-card {
+            width: min(100%, 330px);
+            padding: 28px 24px 24px;
+            text-align: center;
+            border-radius: 20px;
+            background: rgba(30, 12, 18, 0.92);
+            border: 1px solid rgba(233, 69, 96, 0.45);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+        }
+
+        .loading-logo {
+            font-size: 54px;
+            line-height: 1;
+            margin-bottom: 12px;
+            filter: drop-shadow(0 0 18px rgba(233, 69, 96, 0.55));
+            animation: flutuarLogo 2.6s ease-in-out infinite;
+        }
+
+        .loading-logo img {
+            display: block;
+            width: 72px;
+            height: 72px;
+            margin: 0 auto;
+            object-fit: contain;
+        }
+
+        @keyframes flutuarLogo {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+
+        .loading-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #ffe7ea;
+        }
+
+        .loading-text {
+            margin-top: 6px;
+            font-size: 12px;
+            color: #d8a6ae;
+        }
+
+        .loading-spinner {
+            width: 22px;
+            height: 22px;
+            margin: 16px auto 0;
+            border-radius: 50%;
+            border: 3px solid rgba(233, 69, 96, 0.25);
+            border-top-color: #e94560;
+            animation: girarCarregamento 0.9s linear infinite;
+        }
+
+        @keyframes girarCarregamento {
+            to { transform: rotate(360deg); }
+        }
+
+        .loading-btn {
+            appearance: none;
+            margin-top: 16px;
+            padding: 10px 22px;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            color: #ffffff;
+            background: linear-gradient(135deg, #e94560, #9e2035);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 0 18px rgba(233, 69, 96, 0.35);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .loading-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 0 26px rgba(233, 69, 96, 0.6);
+        }
+
+        .loading-btn:disabled { opacity: 0.35; cursor: default; box-shadow: none; }
+        .loading-btn:focus-visible { outline: 2px solid #f0a6b0; outline-offset: 3px; }
+
         /* ============================================================
            PLANO DE FUNDO (imagem com opacidade de 45%)
         ============================================================ */
@@ -942,7 +1052,19 @@
         }
     </style>
 </head>
-<body>
+<body class="loading">
+
+    <!-- TELA DE CARREGAMENTO (o clique libera o autoplay) -->
+    <div class="loading-screen" id="loadingScreen" role="dialog" aria-modal="true" aria-label="Carregando o site">
+        <div class="loading-card">
+            <div class="loading-logo" aria-hidden="true">🎸</div>
+            <!-- Troque o emoji acima pela logo do site quando estiver pronta -->
+            <h2 class="loading-title">Moriya Hero Setlist</h2>
+            <p class="loading-text" id="loadingText">Carregando...</p>
+            <div class="loading-spinner" id="loadingSpinner" aria-hidden="true"></div>
+            <button type="button" class="loading-btn" id="loadingBtn" disabled>Entrar</button>
+        </div>
+    </div>
 
     <!-- 0. PLANO DE FUNDO (carregado de backgrounds.json) -->
     <div class="site-background" id="siteBackground" aria-hidden="true">
@@ -1014,7 +1136,7 @@
     <div class="ipod" id="ipod" aria-label="Mini player de músicas">
         <div class="ipod-screen">
             <div class="ipod-top">
-                <span>Now Playing</span>
+                <span id="ipodStatus">Now Playing</span>
                 <span class="ipod-time" id="ipodTime">0:00 / 0:00</span>
             </div>
             <div class="ipod-track" id="ipodTrack">Carregando playlist...</div>
@@ -1548,12 +1670,22 @@
         const ipodNext = document.getElementById('ipodNext');
         const ipodMute = document.getElementById('ipodMute');
         const ipodVolume = document.getElementById('ipodVolume');
+        const ipodStatus = document.getElementById('ipodStatus');
 
         let playlist = [];
         let faixaAtual = 0;
+        let autoplayPendente = false;
 
         const VOLUME_PADRAO = 0.25;
         let volumeAnterior = VOLUME_PADRAO;
+
+        const loadingScreen = document.getElementById('loadingScreen');
+        const loadingText = document.getElementById('loadingText');
+        const loadingBtn = document.getElementById('loadingBtn');
+        const loadingSpinner = document.getElementById('loadingSpinner');
+
+        let playlistCarregada = false;
+        let entrouNoSite = false;
 
         function nomeDoArquivo(caminho) {
             const nome = String(caminho || '').split('/').pop().split('\\').pop();
@@ -1572,6 +1704,47 @@
             const seg = Math.floor(segundos % 60).toString().padStart(2, '0');
             return `${min}:${seg}`;
         }
+
+        function tocarFaixaComAutoplay() {
+            const promessa = ipodAudio.play();
+            if (!promessa) return;
+
+            promessa.catch(erro => {
+                if (ipodAudio.error) return;
+                if (erro.name === 'NotAllowedError') {
+                    autoplayPendente = true;
+                    ipodStatus.textContent = 'Toque para tocar';
+                }
+                console.warn('Não foi possível reproduzir:', erro);
+                atualizarBotaoPlayIpod();
+            });
+        }
+
+        function prepararEntrada() {
+            if (!playlistCarregada) return;
+
+            loadingSpinner.hidden = true;
+            loadingText.textContent = playlist.length > 0
+                ? 'Tudo pronto!'
+                : 'Playlist vazia, mas pode entrar.';
+            loadingBtn.disabled = false;
+            loadingBtn.focus();
+        }
+
+        function entrarNoSite() {
+            if (!playlistCarregada || entrouNoSite) return;
+
+            entrouNoSite = true;
+            loadingScreen.classList.add('loading-screen--saindo');
+            document.body.classList.remove('loading');
+            setTimeout(() => { loadingScreen.hidden = true; }, 450);
+
+            if (playlist.length > 0) {
+                tocarFaixaComAutoplay();
+            }
+        }
+
+        loadingScreen.addEventListener('click', entrarNoSite);
 
         function atualizarIconeVolume() {
             const volume = ipodAudio.volume;
@@ -1628,6 +1801,7 @@
             if (playlist.length === 0) {
                 ipodTrack.textContent = 'Nenhuma música em musicas.json';
                 ipodTrack.removeAttribute('title');
+                ipodStatus.textContent = 'Sem playlist';
                 ipodTime.textContent = '0:00 / 0:00';
                 ipodProgress.value = 0;
                 ipodProgress.style.setProperty('--progresso', '0%');
@@ -1659,10 +1833,7 @@
             ipodProgress.style.setProperty('--progresso', '0%');
 
             if (tocar) {
-                ipodAudio.play().catch(erro => {
-                    console.warn('Não foi possível reproduzir:', erro);
-                    atualizarBotaoPlayIpod();
-                });
+                tocarFaixaComAutoplay();
             }
 
             atualizarBotoesIpod();
@@ -1680,6 +1851,15 @@
 
         ipodNext.addEventListener('click', () => carregarFaixa(faixaAtual + 1, true));
         ipodPrev.addEventListener('click', () => carregarFaixa(faixaAtual - 1, true));
+
+        // Se o navegador bloquear o autoplay, o primeiro clique fora do iPod inicia a música.
+        document.addEventListener('click', (evento) => {
+            if (!autoplayPendente || !ipodAudio.paused) return;
+            if (!(evento.target instanceof Element)) return;
+            if (evento.target.closest('.ipod')) return;
+            autoplayPendente = false;
+            tocarFaixaComAutoplay();
+        });
 
         ipodProgress.addEventListener('input', () => {
             const duracao = ipodAudio.duration;
@@ -1703,11 +1883,20 @@
             ipodTime.textContent = `0:00 / ${formatarTempoIpod(ipodAudio.duration)}`;
         });
 
-        ipodAudio.addEventListener('play', atualizarBotaoPlayIpod);
-        ipodAudio.addEventListener('pause', atualizarBotaoPlayIpod);
+        ipodAudio.addEventListener('play', () => {
+            autoplayPendente = false;
+            ipodStatus.textContent = 'Now Playing';
+            atualizarBotaoPlayIpod();
+        });
+        ipodAudio.addEventListener('pause', () => {
+            ipodStatus.textContent = 'Pausado';
+            atualizarBotaoPlayIpod();
+        });
         ipodAudio.addEventListener('ended', () => carregarFaixa(faixaAtual + 1, true));
         ipodAudio.addEventListener('error', () => {
             if (playlist.length === 0) return;
+            autoplayPendente = false;
+            ipodStatus.textContent = 'Erro';
             ipodTrack.textContent = `Erro ao carregar: ${playlist[faixaAtual].arquivo}`;
             ipodTrack.title = ipodTrack.textContent;
         });
@@ -1736,11 +1925,15 @@
                 playlist = [];
             }
 
-            atualizarTelaIpod();
-
             if (playlist.length > 0) {
-                carregarFaixa(0, false);
+                const indiceAleatorio = Math.floor(Math.random() * playlist.length);
+                carregarFaixa(indiceAleatorio, false);
+            } else {
+                atualizarTelaIpod();
             }
+
+            playlistCarregada = true;
+            prepararEntrada();
         }
 
         carregarPlaylist();
