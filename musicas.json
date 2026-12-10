@@ -1,3 +1,6 @@
-[{"titulo": "Look at the Sky", "arquivo": "musicas/Look at the Sky.opus" },
- {"titulo": "Minecraft - pigstep (Silvagunner)", "arquivo": "musicas/pigsi.ogg" }
+[
+    {"titulo": "Porter Robinson -Look at the Sky", "arquivo": "musicas/Look at the Sky.opus" },
+    {"titulo": "Minecraft - pigstep (Silvagunner)", "arquivo": "musicas/pigsi.ogg" },
+    {"titulo": "Laura Shigihara - Graze the Roof", "arquivo": "musicas/Graze the Roof.opus" },
+    {"titulo": "Muse - Uprising (Does It Offend You Yeah Mix)", "arquivo": "musicas/UprisingDIOYYM.opus" }
 ]
