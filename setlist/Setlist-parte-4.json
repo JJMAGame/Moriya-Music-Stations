@@ -7,62 +7,62 @@
         "mapas": [
             {
                 "nome": "Æternity - Self-Destruct Sequence (Extended Aeon Bridge Cover)",
-                "base": 1,
+                "base": 6,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "Conjurer - Choke",
-                "base": 1,
+                "base": 3,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "Conjurer - The Mire",
-                "base": 1,
+                "base": 3,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "Hollywood Burns - Scherzo No. 5 in Death Minor",
-                "base": 1,
+                "base": 6,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "Keygen Church - Tenebre Rosso Sangue",
-                "base": 1,
+                "base": 4,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "LilDeuceDeuce - Beep Beep I'm a Sheep",
-                "base": 1,
+                "base": 4,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "Manuel - Gas Gas Gas",
-                "base": 1,
+                "base": 4,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "MASTER BOOT RECORD - BAYAREA.BMP",
-                "base": 1,
+                "base": 6,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "MASTER BOOT RECORD - Castlevania",
-                "base": 1,
+                "base": 6,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "MASTER BOOT RECORD - DMA 0 DRAM REFRESH",
-                "base": 1,
+                "base": 5,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "Teminite - Believe",
-                "base": 1,
+                "base": 4,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "The Algorithm - Trojans (Hard Mode)",
-                "base": 1,
+                "base": 5,
                 "dificuldade": "1,2,3,4"
             },
             {
@@ -72,12 +72,17 @@
             },
             {
                 "nome": "Touché Amoré - ~",
-                "base": 1,
+                "base": 2,
                 "dificuldade": "1,2,3,4"
             },
             {
                 "nome": "Yesten's Legacy - SEXSEXSEXSEXSEX",
-                "base": 1,
+                "base": 4,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "The Tony Danza Tapdance Extravaganza - Paul Bunyan and the Blue Ox",
+                "base": 4,
                 "dificuldade": "1,2,3,4"
             },
             {
@@ -147,12 +152,12 @@
             },
             {
                 "nome": "Sabrepulse - Close To Me (Intro)",
-                "base": 1,
+                "base": 8,
                 "dificuldade": "4"
             },
             {
                 "nome": "The Long Faces - Jane!",
-                "base": 1,
+                "base": 2,
                 "dificuldade": "4"
             }
         ],
