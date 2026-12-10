@@ -102,7 +102,7 @@
             },
             {
                 "nome": "DistantCry - Beat 24",
-                "base": 1,
+                "base": 6,
                 "dificuldade": "4"
             },
             {
@@ -122,7 +122,7 @@
             },
             {
                 "nome": "LadyBaby - Nippon Manju",
-                "base": 1,
+                "base": 3,
                 "dificuldade": "4"
             },
             {
@@ -136,8 +136,8 @@
                 "dificuldade": "4"
             },
             {
-                "nome": "Telefraged",
-                "base": 1,
+                "nome": "Digital Descendat - Telefraged",
+                "base": 4,
                 "dificuldade": "4"
             },
             {
