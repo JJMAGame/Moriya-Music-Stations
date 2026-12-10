@@ -144,6 +144,16 @@
                 "nome": "Wood Man Stage (OST Mix) - Mega Man 2",
                 "base": 1,
                 "dificuldade": "4"
+            },
+            {
+                "nome": "Sabrepulse - Close To Me (Intro)",
+                "base": 1,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "The Long Faces - Jane!",
+                "base": 1,
+                "dificuldade": "4"
             }
         ],
         "videoId": ""
