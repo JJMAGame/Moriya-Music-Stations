@@ -1,6 +1,6 @@
 [
     {
-        "nome": "Moriya Music Stations - Parte 4 (desenvolvimento)",
+        "nome": "Moriya Music Stations - Parte 4 (Maldito Teclado do Crl)",
         "dataInicio": "",
         "dataFim": "",
         "linkDownload": "https://github.com/JJMAGame/Moriya-Music-Stations/releases/tag/setlistmms4",
@@ -156,6 +156,7 @@
                 "dificuldade": "4"
             }
         ],
-        "videoId": ""
+        "videoId": "",
+        "rainbow": true
     }
 ]
