@@ -271,6 +271,13 @@
             outline-offset: 3px;
         }
 
+        /* Segundo botão circular: Highway (logo e link provisórios em #) */
+        @media (min-width: 1321px) {
+            .btn-clone-hero.btn-highway {
+                top: calc(10% + 112px);
+            }
+        }
+
         /* Cabeçalho do painel esquerdo (não rola junto com a lista) */
         .eventos-head {
             display: flex;
@@ -1009,6 +1016,9 @@
                 width: 54px;
                 height: 54px;
             }
+            .btn-clone-hero.btn-highway {
+                left: 82px;
+            }
         }
 
         @media (max-width: 1024px) {
@@ -1033,6 +1043,9 @@
                 top: -34px;
                 width: 48px;
                 height: 48px;
+            }
+            .btn-clone-hero.btn-highway {
+                left: 72px;
             }
             .ipod {
                 left: 14px;
@@ -1087,6 +1100,10 @@
         <section class="container-eventos" aria-label="Setlists disponíveis">
             <a class="btn-clone-hero" href="https://clonehero.net/" target="_blank" rel="noopener noreferrer" aria-label="Abrir o site do Clone Hero" title="Clone Hero">
                 <img src="images/Ch.png" alt="Clone Hero">
+            </a>
+            <!-- Highway: troque o src="#" pela logo e o href="#" pelo link de download -->
+            <a class="btn-clone-hero btn-highway" href="https://github.com/JJMAGame/Moriya-Music-Stations/releases/tag/M-highways" aria-label="Baixar o Highway" title="Baixar o Highway">
+                <img src="images/Highway.png" alt="Highway">
             </a>
 
             <div class="eventos-head">
