@@ -1,0 +1,172 @@
+[
+    {
+        "nome": "Moriya Music Stations - Parte 5 (Saaborr muisca)",
+        "dataInicio": "",
+        "dataFim": "",
+        "linkDownload": "https://github.com/JJMAGame/Moriya-Music-Stations/releases/tag/setlistmms5",
+        "mapas": [
+            {
+                "nome": "Camellia - NIGHTMARE † CITY",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Chezile - Beanie",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Childhood - Californian Light",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Dealer - Grotesque",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Eric Johnson - Cliffs Of Dover",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Fleet Foxes - White Winter Hymnal",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Jack Wall - Snakeskin Boots",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Jun Ishikawa - Cushy Cloud (Storm) (2x Bass)",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Kanon Oguni - The Flame Seal 135 Seconds",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Lisa Miskovsky - Still Alive",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Machine Girl - Krystle (URL Cyber Palace Mix)",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "MC Kevin o Chris & MC Cajá - Espera eu Chegar",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Metro Boomin - Annihilate (Spider-Man꞉ Across the Spider-Verse) (ft. Swae Lee, Lil Wayne & Offset)",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Mr. Sauceman - Pepperman Strikes!",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "noranekosai - KHYMΞXΛ (feat. ricono)",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "O Terno - Eu tomei coca, você encheu a cara (Ao Vivo)",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Patryk Scelina - Fondue los Muertos",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Ruby My Dear - Clinpf Eepfwoof",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Scar Symmetry - Technocalyptic Cybergeddon",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "siromaru + cranky - conflict",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Slayer - Raining Blood",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "SpongeBob SquarePants - Preparing The Krabby Patty",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Tame Impala - Let It Happen",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Various Artists - DirtyHertz's Solo Medley 3",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "virkato - Waltz No. 17 in G Minor 'Waltz of the Big Dogs'",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Virtual Riot - Pray For Riddim",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "XS Project - Bochka Bass Kolbaser",
+                "base": 1,
+                "dificuldade": "1,2,3,4"
+            },
+            {
+                "nome": "Lucas Inutilismo x Nando Moura - Guitar Battle",
+                "base": 1,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Muris Varajic - Insane Neoclassical Shred",
+                "base": 1,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Sum 41 - You Wanted War",
+                "base": 1,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Mori Calliope - Excuse My Rudeness... (ReeK_s _Dude, What_s a Genre_ Remix)",
+                "base": 1,
+                "dificuldade": "4"
+            },
+            {
+                "nome": "Sonata Arctica - Silence Solo Medley (Revisited)",
+                "base": 1,
+                "dificuldade": "4"
+            }
+        ],
+        "videoId": "",
+        "rainbow": false
+    }
+]
